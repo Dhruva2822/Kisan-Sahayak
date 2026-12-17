@@ -1,0 +1,47 @@
+{
+  "dataset": "PlantVillage (spMohanty/PlantVillage-Dataset raw/color, CC0 1.0)",
+  "image_size": 160,
+  "num_classes": 38,
+  "split_counts": {
+    "train": 4250,
+    "val": 911,
+    "test": 911
+  },
+  "selected_model": "MobileNetV2Transfer",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-09T05:53:29.787837+00:00",
+  "baseline_cnn": {
+    "accuracy": 0.0274,
+    "precision_macro": 0.0011,
+    "recall_macro": 0.0274,
+    "f1_macro": 0.0021,
+    "f1_weighted": 0.0021,
+    "history_val_accuracy": [
+      0.0285,
+      0.0263,
+      0.0263,
+      0.0263
+    ]
+  },
+  "mobilenetv2_transfer": {
+    "accuracy": 0.9265,
+    "precision_macro": 0.9282,
+    "recall_macro": 0.9265,
+    "f1_macro": 0.9261,
+    "f1_weighted": 0.9261,
+    "history_val_accuracy": [
+      0.8288,
+      0.8364,
+      0.8738,
+      0.9023,
+      0.9056,
+      0.8913,
+      0.9276
+    ]
+  },
+  "best_model_metrics": {
+    "accuracy": 0.9265,
+    "f1_macro": 0.9261,
+    "f1_weighted": 0.9261
+  }
+}

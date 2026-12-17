@@ -1,0 +1,152 @@
+{
+  "appName": "Kisan Sahayak",
+  "tagline": "Practical Field Companion for Indian Farmers",
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "cropTools": "Crop Tools",
+    "disease": "Scan a Leaf",
+    "soil": "Analyze Soil",
+    "yield": "Estimate Yield",
+    "farms": "My Farms",
+    "weather": "Weather & Advice",
+    "history": "Farm Records",
+    "profile": "Profile",
+    "help": "Help & Feedback",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Log out"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "exportCsv": "Export CSV",
+    "printReport": "Print Report",
+    "onlineRequired": "Internet connection required for new AI scans and live weather.",
+    "offlineMode": "You are offline. Showing previously saved records where available.",
+    "noData": "No records found yet.",
+    "selectFarm": "Select Farm",
+    "allFarms": "All Farms",
+    "language": "Language",
+    "english": "English",
+    "telugu": "తెలుగు",
+    "consultSpecialist": "Consult a local agricultural officer or Krishi Vigyan Kendra (KVK) for field confirmation."
+  },
+  "landing": {
+    "welcomeBadge": "Welcome to Kisan Sahayak",
+    "heroTitle": "Practical Digital Support for Every Harvest",
+    "heroSubtitle": "Check crop leaves from your phone, read soil health cards clearly, estimate seasonal yields, and follow field weather guidance in English and Telugu.",
+    "startBtn": "Start",
+    "continueBtn": "Enter Kisan Sahayak"
+  },
+  "auth": {
+    "registerTitle": "Farmer Registration",
+    "loginTitle": "Farmer Login",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number (Optional)",
+    "password": "Password",
+    "state": "State",
+    "district": "District",
+    "preferredLanguage": "Preferred Language",
+    "createAccount": "Create Farmer Account",
+    "signInBtn": "Sign In",
+    "haveAccount": "Already have an account?",
+    "noAccount": "New to Kisan Sahayak?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "overviewTab": "Daily Overview",
+    "trendsTab": "Trends",
+    "totalFarms": "Registered Farms",
+    "totalAnalyses": "Total Analyses",
+    "healthyRecords": "Healthy Leaf Scans",
+    "diseasedRecords": "Disease Alerts",
+    "latestSoil": "Latest Soil Health",
+    "estimatedProductivity": "Avg Estimated Yield",
+    "urgentAlerts": "Urgent Alerts & Pending Actions",
+    "recentActivities": "Recent Farm Activity"
+  },
+  "disease": {
+    "title": "Scan a Leaf",
+    "subtitle": "Upload or capture a clear photo of a single crop leaf. Unrelated images are rejected.",
+    "uploadLabel": "Upload Leaf Photo",
+    "cameraLabel": "Capture Photo",
+    "analyzeBtn": "Check Leaf Health",
+    "crop": "Identified Crop",
+    "predictedDisease": "Condition",
+    "confidence": "Confidence",
+    "qualityScore": "Image Clarity",
+    "gradcamTitle": "Highlighted Leaf Region (Grad-CAM)",
+    "symptoms": "Common Symptoms",
+    "preventive": "Preventive Measures",
+    "nextSteps": "Recommended Next Steps",
+    "inconclusiveTitle": "Scan Inconclusive",
+    "disclaimer": "Predictions support field decisions and are not a definitive agricultural diagnosis."
+  },
+  "soil": {
+    "title": "Analyze Soil",
+    "subtitle": "Upload a Soil Health Card (PDF or image), paste report text, or enter laboratory values.",
+    "tabUpload": "Upload Report",
+    "tabText": "Paste Report Text",
+    "tabManual": "Manual Entry",
+    "analyzeBtn": "Analyze Soil Report",
+    "verifyBtn": "Save Verified Values",
+    "reviewNotice": "Review extracted values below. Missing parameters stay blank and are never guessed.",
+    "parameter": "Parameter",
+    "value": "Value",
+    "unit": "Unit",
+    "status": "Status",
+    "range": "ICAR Range",
+    "cropSuitability": "Suitable Crops",
+    "recommendations": "Soil Improvement Guidance"
+  },
+  "yield": {
+    "title": "Estimate Yield",
+    "subtitle": "Calculate expected harvest using trained regression models and record actual yields.",
+    "predictBtn": "Calculate Expected Harvest",
+    "recordActualTitle": "Record Actual Harvest",
+    "saveActualBtn": "Save Actual Yield",
+    "predictedYield": "Estimated Yield",
+    "totalProduction": "Estimated Total Harvest",
+    "uncertaintyRange": "Expected Range",
+    "historicalAvg": "Dataset Historical Avg",
+    "keyFactors": "Influencing Factors"
+  },
+  "farms": {
+    "title": "My Farms",
+    "addFarm": "Add Farm",
+    "farmName": "Farm / Plot Name",
+    "area": "Area (Hectares)",
+    "soilType": "Soil Type",
+    "irrigation": "Irrigation",
+    "primaryCrop": "Primary Crop",
+    "season": "Season"
+  },
+  "weather": {
+    "title": "Weather & Advice",
+    "subtitle": "Forecast, rainfall outlook, and weather-based guidance for fieldwork on your selected farm.",
+    "refreshWeather": "Update Forecast",
+    "generateAdvice": "Refresh Advice",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed",
+    "rainForecast": "24h Rainfall",
+    "lastUpdated": "Updated"
+  },
+  "history": {
+    "title": "Farm Records",
+    "subtitle": "Find and reopen past leaf scans, soil reports, yield estimates, and actual harvests."
+  },
+  "profile": {
+    "title": "Farmer Profile & Preferences",
+    "updateBtn": "Save Preferences"
+  },
+  "help": {
+    "title": "Help & Feedback",
+    "subtitle": "How to use Kisan Sahayak, troubleshooting tips, and share your feedback."
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "dataset_path": "datasets\\raw\\crop_yield.csv",
+  "raw_rows": 19689,
+  "cleaned_rows": 19477,
+  "coconut_rows_excluded_unit_mismatch": 172,
+  "extreme_outlier_rows_excluded": 40,
+  "year_min": 1997,
+  "year_max": 2020,
+  "num_crops": 54,
+  "num_states": 30,
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ],
+  "crops": [
+    "Arecanut",
+    "Arhar/Tur",
+    "Bajra",
+    "Banana",
+    "Barley",
+    "Black pepper",
+    "Cardamom",
+    "Cashewnut",
+    "Castor seed",
+    "Coriander",
+    "Cotton(lint)",
+    "Cowpea(Lobia)",
+    "Dry chillies",
+    "Garlic",
+    "Ginger",
+    "Gram",
+    "Groundnut",
+    "Guar seed",
+    "Horse-gram",
+    "Jowar",
+    "Jute",
+    "Khesari",
+    "Linseed",
+    "Maize",
+    "Masoor",
+    "Mesta",
+    "Moong(Green Gram)",
+    "Moth",
+    "Niger seed",
+    "Oilseeds total",
+    "Onion",
+    "Other  Rabi pulses",
+    "Other Cereals",
+    "Other Kharif pulses",
+    "Other Summer Pulses",
+    "Peas & beans (Pulses)",
+    "Potato",
+    "Ragi",
+    "Rapeseed &Mustard",
+    "Rice",
+    "Safflower",
+    "Sannhamp",
+    "Sesamum",
+    "Small millets",
+    "Soyabean",
+    "Sugarcane",
+    "Sunflower",
+    "Sweet potato",
+    "Tapioca",
+    "Tobacco",
+    "Turmeric",
+    "Urad",
+    "Wheat",
+    "other oilseeds"
+  ],
+  "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "missing_values_raw": {
+    "Crop": 0,
+    "Crop_Year": 0,
+    "Season": 0,
+    "State": 0,
+    "Area": 0,
+    "Production": 0,
+    "Annual_Rainfall": 0,
+    "Fertilizer": 0,
+    "Pesticide": 0,
+    "Yield": 0
+  },
+  "yield_summary_t_ha": {
+    "mean": 4.071,
+    "median": 1.018,
+    "std": 10.548,
+    "p95": 17.679
+  },
+  "crop_benchmarks": [
+    {
+      "Crop": "Arecanut",
+      "count": 162,
+      "mean": 2.074,
+      "median": 1.294,
+      "min": 0.0,
+      "max": 10.948
+    },
+    {
+      "Crop": "Arhar/Tur",
+      "count": 508,
+      "mean": 0.967,
+      "median": 0.779,
+      "min": 0.137,
+      "max": 68.23
+    },
+    {
+      "Crop": "Bajra",
+      "count": 524,
+      "mean": 2.427,
+      "median": 1.036,
+      "min": 0.208,
+      "max": 74.303
+    },
+    {
+      "Crop": "Banana",
+      "count": 243,
+      "mean": 26.074,
+      "median": 17.86,
+      "min": 0.0,
+      "max": 82.903
+    },
+    {
+      "Crop": "Barley",
+      "count": 297,
+      "mean": 1.596,
+      "median": 1.372,
+      "min": 0.26,
+      "max": 3.988
+    },
+    {
+      "Crop": "Black pepper",
+      "count": 126,
+      "mean": 0.83,
+      "median": 0.517,
+      "min": 0.142,
+      "max": 4.134
+    },
+    {
+      "Crop": "Cardamom",
+      "count": 74,
+      "mean": 0.168,
+      "median": 0.077,
+      "min": 0.0,
+      "max": 2.87
+    },
+    {
+      "Crop": "Cashewnut",
+      "count": 133,
+      "mean": 0.598,
+      "median": 0.46,
+      "min": 0.0,
+      "max": 2.69
+    },
+    {
+      "Crop": "Castor seed",
+      "count": 300,
+      "mean": 0.694,
+      "median": 0.59,
+      "min": 0.07,
+      "max": 2.466
+    },
+    {
+      "Crop": "Coriander",
+      "count": 199,
+      "mean": 0.648,
+      "median": 0.482,
+      "min": 0.0,
+      "max": 5.492
+    },
+    {
+      "Crop": "Cotton(lint)",
+      "count": 476,
+      "mean": 1.797,
+      "median": 1.428,
+      "min": 0.0,
+      "max": 95.994
+    },
+    {
+      "Crop": "Cowpea(Lobia)",
+      "count": 134,
+      "mean": 0.813,
+      "median": 0.764,
+      "min": 0.0,
+      "max": 2.523
+    },
+    {
+      "Crop": "Dry chillies",
+      "count": 419,
+      "mean": 2.078,
+      "median": 1.013,
+      "min": 0.205,
+      "max": 14.0
+    },
+    {
+      "Crop": "Garlic",
+      "count": 250,
+      "mean": 4.545,
+      "median": 3.307,
+      "min": 0.0,
+      "max": 17.0
+    },
+    {
+      "Crop": "Ginger",
+      "count": 323,
+      "mean": 6.442,
+      "median": 4.888,
+      "min": 0.0,
+      "max": 36.358
+    },
+    {
+      "Crop": "Gram",
+      "count": 490,
+      "mean": 0.876,
+      "median": 0.819,
+      "min": 0.0,
+      "max": 9.38
+    },
+    {
+      "Crop": "Groundnut",
+      "count": 725,
+      "mean": 1.361,
+      "median": 1.195,
+      "min": 0.204,
+      "max": 3.673
+    },
+    {
+      "Crop": "Guar seed",
+      "count": 63,
+      "mean": 0.952,
+      "median": 0.812,
+      "min": 0.0,
+      "max": 10.651
+    },
+    {
+      "Crop": "Horse-gram",
+      "count": 371,
+      "mean": 0.463,
+      "median": 0.422,
+      "min": 0.0,
+      "max": 1.3
+    },
+    {
+      "Crop": "Jowar",
+      "count": 513,
+      "mean": 1.072,
+      "median": 0.98,
+      "min": 0.004,
+      "max": 3.579
+    },
+    {
+      "Crop": "Jute",
+      "count": 181,
+      "mean": 7.555,
+      "median": 8.146,
+      "min": 0.0,
+      "max": 25.431
+    },
+    {
+      "Crop": "Khesari",
+      "count": 75,
+      "mean": 0.789,
+      "median": 0.793,
+      "min": 0.281,
+      "max": 1.546
+    },
+    {
+      "Crop": "Linseed",
+      "count": 308,
+      "mean": 0.474,
+      "median": 0.441,
+      "min": 0.0,
+      "max": 1.213
+    },
+    {
+      "Crop": "Maize",
+      "count": 974,
+      "mean": 2.414,
+      "median": 1.955,
+      "min": 0.0,
+      "max": 22.38
+    },
+    {
+      "Crop": "Masoor",
+      "count": 324,
+      "mean": 0.703,
+      "median": 0.705,
+      "min": 0.259,
+      "max": 2.124
+    },
+    {
+      "Crop": "Mesta",
+      "count": 210,
+      "mean": 5.389,
+      "median": 4.935,
+      "min": 0.0,
+      "max": 17.679
+    },
+    {
+      "Crop": "Moong(Green Gram)",
+      "count": 740,
+      "mean": 0.531,
+      "median": 0.511,
+      "min": 0.0,
+      "max": 1.773
+    },
+    {
+      "Crop": "Moth",
+      "count": 110,
+      "mean": 0.446,
+      "median": 0.433,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "Crop": "Niger seed",
+      "count": 192,
+      "mean": 0.424,
+      "median": 0.36,
+      "min": 0.0,
+      "max": 4.988
+    },
+    {
+      "Crop": "Oilseeds total",
+      "count": 29,
+      "mean": 1.996,
+      "median": 1.115,
+      "min": 0.932,
+      "max": 8.528
+    },
+    {
+      "Crop": "Onion",
+      "count": 451,
+      "mean": 11.545,
+      "median": 9.12,
+      "min": 0.0,
+      "max": 80.268
+    },
+    {
+      "Crop": "Other  Rabi pulses",
+      "count": 355,
+      "mean": 0.78,
+      "median": 0.741,
+      "min": 0.0,
+      "max": 4.0
+    },
+    {
+      "Crop": "Other Cereals",
+      "count": 146,
+      "mean": 0.85,
+      "median": 0.779,
+      "min": 0.095,
+      "max": 4.394
+    },
+    {
+      "Crop": "Other Kharif pulses",
+      "count": 382,
+      "mean": 0.7,
+      "median": 0.645,
+      "min": 0.0,
+      "max": 2.8
+    },
+    {
+      "Crop": "Other Summer Pulses",
+      "count": 10,
+      "mean": 0.86,
+      "median": 0.679,
+      "min": 0.335,
+      "max": 2.8
+    },
+    {
+      "Crop": "Peas & beans (Pulses)",
+      "count": 369,
+      "mean": 1.394,
+      "median": 0.934,
+      "min": 0.212,
+      "max": 13.102
+    },
+    {
+      "Crop": "Potato",
+      "count": 625,
+      "mean": 12.0,
+      "median": 10.163,
+      "min": 0.0,
+      "max": 33.775
+    },
+    {
+      "Crop": "Ragi",
+      "count": 498,
+      "mean": 1.215,
+      "median": 1.039,
+      "min": 0.078,
+      "max": 4.337
+    },
+    {
+      "Crop": "Rapeseed &Mustard",
+      "count": 528,
+      "mean": 0.792,
+      "median": 0.738,
+      "min": 0.08,
+      "max": 6.345
+    },
+    {
+      "Crop": "Rice",
+      "count": 1197,
+      "mean": 2.218,
+      "median": 2.204,
+      "min": 0.017,
+      "max": 8.778
+    },
+    {
+      "Crop": "Safflower",
+      "count": 169,
+      "mean": 0.565,
+      "median": 0.557,
+      "min": 0.0,
+      "max": 1.257
+    },
+    {
+      "Crop": "Sannhamp",
+      "count": 160,
+      "mean": 1.275,
+      "median": 0.405,
+      "min": 0.0,
+      "max": 6.623
+    },
+    {
+      "Crop": "Sesamum",
+      "count": 685,
+      "mean": 0.612,
+      "median": 0.438,
+      "min": 0.0,
+      "max": 69.367
+    },
+    {
+      "Crop": "Small millets",
+      "count": 485,
+      "mean": 0.769,
+      "median": 0.75,
+      "min": 0.0,
+      "max": 2.878
+    },
+    {
+      "Crop": "Soyabean",
+      "count": 349,
+      "mean": 1.083,
+      "median": 1.008,
+      "min": 0.0,
+      "max": 2.845
+    },
+    {
+      "Crop": "Sugarcane",
+      "count": 575,
+      "mean": 48.287,
+      "median": 51.81,
+      "min": 0.29,
+      "max": 99.782
+    },
+    {
+      "Crop": "Sunflower",
+      "count": 441,
+      "mean": 0.934,
+      "median": 0.843,
+      "min": 0.0,
+      "max": 5.02
+    },
+    {
+      "Crop": "Sweet potato",
+      "count": 273,
+      "mean": 9.241,
+      "median": 8.513,
+      "min": 0.0,
+      "max": 26.339
+    },
+    {
+      "Crop": "Tapioca",
+      "count": 201,
+      "mean": 16.667,
+      "median": 11.118,
+      "min": 0.0,
+      "max": 42.098
+    },
+    {
+      "Crop": "Tobacco",
+      "count": 364,
+      "mean": 2.111,
+      "median": 1.394,
+      "min": 0.0,
+      "max": 57.12
+    },
+    {
+      "Crop": "Turmeric",
+      "count": 337,
+      "mean": 3.325,
+      "median": 2.016,
+      "min": 0.0,
+      "max": 19.309
+    },
+    {
+      "Crop": "Urad",
+      "count": 733,
+      "mean": 0.584,
+      "median": 0.57,
+      "min": 0.0,
+      "max": 4.188
+    },
+    {
+      "Crop": "Wheat",
+      "count": 545,
+      "mean": 2.005,
+      "median": 1.668,
+      "min": 0.0,
+      "max": 5.069
+    },
+    {
+      "Crop": "other oilseeds",
+      "count": 126,
+      "mean": 1.789,
+      "median": 0.605,
+      "min": 0.0,
+      "max": 21.38
+    }
+  ]
+}

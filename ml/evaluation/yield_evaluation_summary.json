@@ -1,0 +1,59 @@
+{
+  "dataset": "crop_yield.csv (Indian States 1997-2020, derived from data.gov.in)",
+  "split_strategy": "Chronological: Train <= 2015 (15234), Test > 2015 (4243)",
+  "features_used": [
+    "Crop",
+    "Season",
+    "State",
+    "Area",
+    "Annual_Rainfall"
+  ],
+  "selected_model": "GradientBoostingRegressor",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-08T16:29:29.607186+00:00",
+  "model_comparison": {
+    "LinearRegression": {
+      "mae": 2.3606,
+      "rmse": 5.696,
+      "r2": 0.7219
+    },
+    "RandomForestRegressor": {
+      "mae": 1.285,
+      "rmse": 3.4436,
+      "r2": 0.8984
+    },
+    "GradientBoostingRegressor": {
+      "mae": 1.2867,
+      "rmse": 3.4064,
+      "r2": 0.9005
+    }
+  },
+  "best_model_metrics": {
+    "mae": 1.2867,
+    "rmse": 3.4064,
+    "r2": 0.9005
+  },
+  "residual_p80_t_ha": 1.2362,
+  "feature_importances": [
+    {
+      "feature": "Crop",
+      "importance": 1.4733
+    },
+    {
+      "feature": "State",
+      "importance": 0.1734
+    },
+    {
+      "feature": "Area",
+      "importance": 0.1539
+    },
+    {
+      "feature": "Annual_Rainfall",
+      "importance": 0.0191
+    },
+    {
+      "feature": "Season",
+      "importance": 0.0159
+    }
+  ]
+}

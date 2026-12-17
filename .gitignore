@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/dev-dist/
+*.tsbuildinfo
+*.local
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Databases & Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+uploads/
+
+# Large Datasets & Trained Model Binaries
+datasets/raw/
+datasets/plant_village/
+datasets/tensorflow_datasets/
+datasets/*.zip
+datasets/*.tar.gz
+datasets/*.csv
+!datasets/sample_*.csv
+ml/trained_models/*.keras
+ml/trained_models/*.h5
+ml/trained_models/*.joblib
+ml/trained_models/*.pkl
+ml/trained_models/*.tflite
+ml/trained_models/.keras_cache/
+tensorflow_datasets/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

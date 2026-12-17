@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #faf8f2;
+    color: #262924;
+    font-family: 'Inter', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif;
+  }
+
+  html[data-lang='te'] body {
+    font-family: 'Noto Sans Telugu', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@keyframes leafFly {
+  0% {
+    opacity: 0.95;
+    transform: translate(0, 0) rotate(0deg) scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translate(var(--leaf-dx, 24px), var(--leaf-dy, -32px)) rotate(var(--leaf-rot, 110deg)) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--leaf-dx, 24px) * 1.9), calc(var(--leaf-dy, -32px) * 1.8)) rotate(calc(var(--leaf-rot, 110deg) * 2)) scale(0.55);
+  }
+}
+
+.leaf-particle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  animation: leafFly 760ms cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #ffffff !important;
+  }
+}
